@@ -1,5 +1,7 @@
 # Frontend Routes
 
+These are the routes that the voter uses in the browser to view various parts of the app.
+
 ## Voter Routes
 
 | Route                               | Environment | Description                                            |
