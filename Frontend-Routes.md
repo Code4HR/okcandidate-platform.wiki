@@ -6,8 +6,8 @@ These are the routes that the voter uses in the browser to view various parts of
 
 | Route                               | Environment | Description                                            |
 |-------------------------------------|-------------|--------------------------------------------------------|
-| /                                   | Home        | Has marketing text and location finder                 |
-| /survey                             | TBD         | A list of surveys for the user's location              |
+| /                                   | Home        | Splash Page                                            |
+| /survey                             | TBD         | Survey disambiguation page, if necessary. Else, skip.  |
 | /survey/{id}/category               | Category    | A sortable list of categories in the survey of ID {id} |
 | /survey/{id}/questions              | Survey      | A series of questions in survey of ID {id}             |
 | /results/{passphrase}               | SurveyResults | Match results for a given user on taken surveys        |                
